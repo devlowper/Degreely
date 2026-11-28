@@ -1,12 +1,13 @@
-# 🦉 Degreely — AI Study Abroad Counselor Desktop Application
+# 🎓 Degreely — AI Study Abroad Counselor Desktop Application
 
 <p align="center">
   <img src="https://img.shields.io/badge/Degreely-AI%20Counselor-orange?style=for-the-badge&logo=openai&logoColor=white" alt="Degreely AI" />
-  <img src="https://img.shields.io/badge/Gemini%20API-gemini--2.5--flash-blue?style=for-the-badge" alt="Gemini" />
-  <img src="https://img.shields.io/badge/UI-Claude.ai%20Style-D97757?style=for-the-badge" alt="Claude Style" />
+  <img src="https://img.shields.io/badge/Gemini%20API-gemini--2.5--flash-blue?style=for-the-badge" alt="Gemini API" />
+  <img src="https://img.shields.io/badge/Architecture-Single--Page%20SaaS-D97757?style=for-the-badge" alt="SaaS UI" />
   <img src="https://img.shields.io/badge/Java-17%2B-orange?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 17+" />
   <img src="https://img.shields.io/badge/UI-Java%20Swing%20%2B%20FlatLaf-blue?style=for-the-badge" alt="FlatLaf" />
-  <img src="https://img.shields.io/badge/Build-Maven%20Wrapper-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white" alt="Maven" />
+  <img src="https://img.shields.io/badge/Icons-Lucide%20Vector%20Suite-22C55E?style=for-the-badge" alt="Lucide Icons" />
+  <img src="https://img.shields.io/badge/Dataset-500%2B%20Universities-purple?style=for-the-badge" alt="500+ Universities" />
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License" />
 </p>
 
@@ -14,144 +15,136 @@
 
 ## 📖 Overview
 
-**Degreely** is a production-quality AI counselor desktop application built with **Java 17**, **Java Swing**, and **FlatLaf**, featuring an interface inspired by **Claude.ai** (clean, minimal, warm). 
+**Degreely** is a modern, production-grade AI study-abroad counselor desktop application developed in **Java 17**, **Java Swing**, and **FlatLaf**. Designed with a clean, single-page SaaS interface inspired by **Claude.ai** and **Linear**, Degreely empowers students worldwide (with specialized guidance for Bangladesh and South Asia) to explore top universities, calculate real costs, evaluate admissions requirements, and receive 24/7 personalized higher-education guidance.
 
-Powered by the **Google Gemini API** (`gemini-2.5-flash` by default, with model selection for `gemini-1.5-flash` and `gemini-1.5-pro`), Degreely is tailored for students (primarily from Bangladesh and South Asia) seeking higher education abroad.
-
-### Key Capabilities:
-- **Interactive University Comparison Tables (`uni-table`)**: Automatically parses model output into structured side-by-side comparison tables with attribute groups (Admissions, Costs, Living Expenses, Deadlines, Post-study Work Rights), highlights cheapest tuition and nearest deadlines, and offers **Copy Table** and **Export CSV**.
-- **Multimodal Document Upload (📎)**: Attach SOP drafts, CVs, transcripts, or university brochures (PDF, PNG, JPG, TXT, CSV, DOCX) for constructive admissions review.
-- **Claude-Style Minimal Layout**:
-  - 264px left sidebar with serif brand header, orange "New chat" button, instant search (`Ctrl+K`), and categorized history (*Today / Yesterday / Previous 7 days / Older*).
-  - Empty state with warm spark icon, *"Welcome to Degreely"* serif greeting, and 4 starter prompt cards.
-  - Centered message column with user bubbles (`#F1F5F9`) and assistant markdown rendering.
-  - 24px rounded composer with auto-growing textarea, file chips, and send/stop buttons.
-- **Personalized Student Profile**: Injects the student's CGPA, IELTS score, budget, preferred countries, and intake into the context silently.
-- **Persistent Local History**: Conversations saved automatically to `~/.degreely/chats.json` with Markdown export.
+Powered by the **Google Gemini API** (`gemini-2.5-flash` by default, alongside `gemini-1.5-flash` and `gemini-1.5-pro`), Degreely combines verified institutional data with real-time AI counseling to deliver concise, scannable, and actionable admission strategies.
 
 ---
 
 ## ⚡ Key Highlights
 
-- **Zero Database Setup**: Plug-and-play. All university and scholarship data are loaded from classpath JSON resources, while personal application deadlines are saved locally.
-- **Modern FlatLaf UI**: Styled with clean 8px rounded corners, subtle 1px borders, smooth hover interactions, and cohesive typography.
-- **Unified Discovery Hub**: Welcoming hero banner with quick statistics merged directly into the university catalog for zero-click exploration.
-- **Non-Blocking Concurrency**: Data filtering and search run on background threads using `SwingWorker`, ensuring a fluid 60 FPS experience with no UI freezing.
-- **Smart Admission Predictor**: Multi-variable mathematical model that computes real admission probabilities based on GPA, IELTS, and degree selectivity.
-- **Built-in Maven Wrapper**: Includes `mvnw` and `mvnw.cmd` configured with automatic `JAVA_HOME` detection for a frictionless first run.
+- **Single-Page SaaS Architecture**: Distraction-free desktop experience with no legacy top navbar. Features a persistent 264px left sidebar with quick search (`Ctrl+K`), conversation management, and direct navigation between the **University Catalog** and **AI Chat**.
+- **500+ Top Global Universities**: Curated dataset of **566 institutions across 35+ countries** (US, UK, Canada, Germany, Australia, Switzerland, Singapore, Japan, etc.) with QS World Rankings #1 to #520+, verified tuition fees, GPA cutoffs, and minimum IELTS scores.
+- **Side-by-Side Comparison Matrix (`uni-table`)**: Select 2 or 3 universities to compare tuition, living costs, minimum GPA, IELTS cutoffs, application deadlines, and post-study work visa rights in an interactive comparison table with **Copy Table** and **Export CSV** support.
+- **Concise & Scannable AI Counseling**: AI responses are engineered to provide clear, high-impact guidance (~150–250 words) with bold key metrics, funding feasibilities, and strategic next steps without overwhelming walls of text.
+- **Lucide Vector Icon Suite**: Standard 24x24 resolution-independent vector icons with pure anti-aliasing and zero DPI distortion, eliminating Unicode tofu glyphs (`[]`) across all display scales.
+- **Multimodal Document Upload (📎)**: Attach Statement of Purpose (SOP) drafts, CVs, academic transcripts, or brochures (PDF, PNG, JPG, TXT, CSV, DOCX) for constructive admissions feedback.
+- **Student Profile Personalization**: Automatically tailors admission assessments and scholarship guidance using your stored CGPA, IELTS band, target degree, budget, and destination preferences.
+- **Zero Database Configuration**: Runs out-of-the-box. Institutional datasets load from classpath JSON resources, while conversation history and student profiles are securely persisted to `~/.degreely/`.
 
 ---
 
-## 🏛️ Core Features & Capabilities
+## 🏛️ Core Features
 
-### 1. ✦ Degreely AI Study Abroad Counselor (Claude-Style Interface)
-- **AI-Powered Admissions Advising**: Focused on students from Bangladesh and South Asia planning to study abroad. Answers questions on university selection, admission cutoffs, visas, exams (IELTS/TOEFL/GRE), and SOP reviews.
-- **Claude.ai Minimal Layout**:
-  - **Left Sidebar (264px)**: Serif app title, orange "New chat" button, instant search (`Ctrl+K`), categorized history (*Today / Yesterday / Previous 7 days / Older*), with pin, rename, and delete actions.
-  - **Empty State**: Centered warm spark icon, large serif greeting (*"Welcome to Degreely"*), and 4 quick starter prompt cards.
-  - **Message Stream**: Right-aligned user bubbles (`#F1F5F9`) and left-aligned assistant messages with full markdown formatting, "Thinking..." indicator, and Copy / Regenerate actions.
-  - **Composer (24px radius)**: Auto-growing input, paperclip file attachment button (PDF, Images, TXT, CSV, DOCX), 2-3 university compare button (`⚖️`), and orange send button.
+### 1. ✦ Degreely AI Admissions Counselor
+- **Context-Aware Higher Education Advising**: Answers complex questions regarding university admission thresholds, scholarship feasibility (DAAD, Fulbright, Chevening, Commonwealth), visa interview guidelines, and SOP refinements.
+- **Intelligent Conversation Titling**: Automatically generates meaningful, compact session titles from your initial inquiry instead of generic placeholders.
+- **Dynamic Action Bar**: Quick **Copy** (with visual checkmark feedback) and **Regenerate** options beneath assistant messages.
+- **Adaptive Message Bubbles**: Responsive user message bubbles constrained to 540px with automatic word-wrapping to prevent horizontal layout clipping on long prompts.
 
-### 2. ⚖️ 2 & 3 University Side-by-Side Comparison Tables (`uni-table`)
-- **Direct Compare Dialog**: Pick 1st, 2nd, and optional 3rd university from the top 20 global institutions with custom field of study and degree level.
-- **Structured Comparison Matrix**:
-  - **Admission Requirements**: Min GPA, IELTS/TOEFL cutoffs, GRE/GMAT requirements, document checklists.
-  - **Cost & Financial Aid**: Annual tuition fees, monthly living costs by country, scholarships (DAAD, Vanier, Chevening, Fulbright).
-  - **Deadlines & Intake**: Application deadlines and available intakes (Fall / Spring).
-  - **Post-Study Work**: PSW visa rights (e.g. 18-month German Job Seeking visa, 3-year Canadian PGWP, 3-year US STEM OPT).
-- **Interactive Controls**: Table header includes **Copy Table** and **Export CSV** for instant spreadsheet export.
-- **Dual Engine**: Generates instantly from local database, and enriches with deep AI insights when Gemini API key is configured.
+### 2. 🌍 University Discovery Catalog & Filtering
+- **Multi-Parameter Search & Filter**: Filter universities instantly by:
+  - Keyword (name, city, country, or degree major).
+  - Destination country (dynamic dropdown covering 35+ nations).
+  - Degree level (Bachelor, Master, PhD).
+  - Annual tuition tier (Tuition-Free, Under $35k/yr, Under $60k/yr, or Any).
+- **High-Performance Pagination**: Dynamic chunk loading ("Load More +30") maintaining fluid 60 FPS performance while browsing hundreds of institutions.
+- **Direct AI Inquiries**: Each university card features an **Ask AI Counselor** shortcut that immediately triggers dedicated counseling for that institution.
 
-### 3. 📎 Multimodal Document Evaluation
-- Attach SOP drafts, CVs, transcripts, and admission letters (PDF, PNG, JPG, TXT, CSV, DOCX) directly into the chat for constructive admissions feedback.
+### 3. ⚖️ Multi-University Comparison Tool
+- Accessible from both the **Home Catalog** and **Chat Workspace**.
+- Compares key institutional dimensions side-by-side:
+  - **Academic Cutoffs**: Minimum GPA requirements, IELTS/TOEFL bands, GRE/GMAT policies.
+  - **Financial Realities**: Annual tuition fees ($0 in Germany, up to $60k+ in private US institutions) and estimated monthly living costs.
+  - **Immigration & Visas**: Post-Study Work (PSW) permits (e.g. 3-year US STEM OPT, 2-year UK Graduate Route, 3-year Canada PGWP, 18-month German Job Seeking visa).
+  - **Application Logistics**: Target intakes (Fall/Spring), priority deadlines, and document checklists.
+- Single-click **Copy Table** to clipboard or **Export CSV** for spreadsheet analysis.
 
-### 4. 👤 Personalized Student Profile
-- In-app profile modal stores your current degree, CGPA, IELTS score, preferred countries, and budget, silently tailoring all AI answers to your exact background.
-
-### 5. 💾 Local Conversation Persistence & Markdown Export
-- All chats are saved locally to `~/.degreely/chats.json` with zero database setup required, and can be exported as `.md` files anytime.
+### 4. 👤 Student Academic Profile
+- Access via **My Student Profile** in the bottom left sidebar.
+- Stores cumulative CGPA, IELTS band, GRE scores, yearly budget, target intake, and work experience.
+- Silently incorporated into Gemini system prompts to contextualize every recommendation.
 
 ---
 
-## 🎨 Design System & Tokens
+## 🎨 Design System & Palette
 
-Degreely implements a consistent, accessible design palette:
+Degreely adopts a warm, modern palette inspired by contemporary developer tools:
 
 | Token | Hex / Value | Description |
 |---|---|---|
 | **Primary** | `#E37712` | Signature Degreely Warm Orange |
-| **Primary Hover** | `#D2500E` | Button and interactive hover state |
-| **Text Primary** | `#2B3340` | Deep slate for body and titles |
-| **Text Secondary**| `#697386` | Medium slate for subtitles and metadata |
-| **Text Muted** | `#8C93A1` | Subtle grey for captions and placeholders |
-| **Background** | `#FCFCFC` | Application main workspace canvas |
-| **Card Surface** | `#FFFFFF` | Clean white elevated cards |
-| **Border** | `#E5E7EB` | Subtle 1px dividing borders |
-| **Highlight Blue**| `#EFF6FF` | Soft blue badges and info alerts |
-| **Highlight Green**| `#DCFCE7` | Winning comparison metric highlight |
-| **Highlight Red** | `#FEE2E2` | Closing soon alert & reach warnings |
-| **Corner Radius** | `8px` | Modern rounded corners across all components |
-| **Typography** | `Inter`, `Segoe UI` | Clean sans-serif font stack |
+| **Primary Hover** | `#D2500E` | Interactive button hover state |
+| **Primary Light** | `#FFF7ED` | Soft tinted card backgrounds |
+| **Text Primary** | `#0F172A` | Deep slate for headers and body typography |
+| **Text Secondary**| `#475569` | Medium slate for subtitles and metadata |
+| **Text Muted** | `#94A3B8` | Subtle grey for captions and placeholders |
+| **Background** | `#F8FAFC` | Main application canvas |
+| **Card Surface** | `#FFFFFF` | Elevated container surfaces |
+| **Border** | `#E2E8F0` | Crisp 1px dividing borders |
+| **Success / Free**| `#10B981` | Green badge for $0 tuition and confirmation states |
+| **Highlight Blue**| `#EFF6FF` | Soft blue badges for file chips and academic tags |
+| **Typography** | `Inter`, `Segoe UI` | Clean modern sans-serif font stack |
 
 ---
 
-## 🏗️ Project Structure
+## 🏗️ Project Architecture
 
 ```
 Degreely/
-├── pom.xml                               # Maven project configuration
-├── README.md                             # Project documentation
+├── pom.xml                               # Maven project configuration (Java 17 source/target)
+├── README.md                             # Comprehensive project documentation
 ├── mvnw / mvnw.cmd                       # Maven Wrapper executables
-├── .mvn/wrapper/                         # Maven Wrapper jar and properties
+├── .mvn/wrapper/                         # Maven Wrapper binary and properties
+├── .vscode/settings.json                 # Automatic Java build configuration for VS Code
 └── src/
     └── main/
         ├── java/
         │   └── com/degreely/app/
-        │       ├── Main.java             # Entry point & Look-and-Feel initializer
+        │       ├── Main.java             # Application launcher & FlatLaf initialization
         │       │
-        │       ├── controller/           # Business logic & services
+        │       ├── controller/           # Core controllers and services
         │       │   ├── ChatStorageService.java   # Local conversation persistence (~/.degreely/chats.json)
-        │       │   ├── GeminiService.java        # Gemini REST client & streaming prompt manager
-        │       │   ├── StudentProfileService.java# Profile context manager (~/.degreely/profile.json)
-        │       │   └── UniversityService.java    # Institutional data & comparison table builder
+        │       │   ├── GeminiService.java        # Gemini REST API client & prompt engineer
+        │       │   ├── StudentProfileService.java# Profile manager (~/.degreely/profile.json)
+        │       │   └── UniversityService.java    # 566+ university catalog & comparison builder
         │       │
-        │       ├── model/                # Clean data transfer entities
+        │       ├── model/                # Clean domain models
         │       │   ├── ChatMessage.java          # Message entity (role, content, files, uniTableJson)
-        │       │   ├── ChatSession.java          # Conversation session (id, title, timestamp)
-        │       │   ├── Program.java              # Degree program entity
-        │       │   ├── Scholarship.java          # International scholarship entity
-        │       │   ├── StudentProfile.java       # Academic background profile entity
-        │       │   ├── UniTableData.java         # Structured 2-3 university comparison model
-        │       │   └── University.java           # University institution entity
+        │       │   ├── ChatSession.java          # Conversation session (id, title, timestamps)
+        │       │   ├── Program.java              # Degree program entity (name, level, faculty)
+        │       │   ├── StudentProfile.java       # User academic profile model
+        │       │   ├── UniTableData.java         # Structured 2-3 university comparison matrix
+        │       │   └── University.java           # University entity (rank, fees, cutoffs, visa)
         │       │
-        │       ├── util/                 # Reusable helpers & design tokens
-        │       │   ├── Icons.java                # Resolution-independent vector icons (Graphics2D)
+        │       ├── util/                 # Utilities and design tokens
+        │       │   ├── Icons.java                # Resolution-independent Lucide 24x24 vector icons
         │       │   ├── JsonLoader.java           # Classpath JSON resource loader
-        │       │   ├── Theme.java                # Design tokens, color palette, typography
+        │       │   ├── Theme.java                # Global color tokens and typography constants
         │       │   └── UI.java                   # Standardized component factory (buttons, badges)
         │       │
-        │       └── view/                 # User interface views & components
-        │           ├── MainFrame.java            # Main application window
-        │           ├── ChatPage.java             # Claude-style central chat workspace
+        │       └── view/                 # User interface views and dialogs
+        │           ├── MainFrame.java            # Main SaaS container with CardLayout switching
+        │           ├── HomePage.java             # University discovery catalog, filters & pagination
+        │           ├── ChatPage.java             # AI Counselor workspace & message renderer
         │           └── components/chat/
-        │               ├── ApiKeyDialog.java         # Gemini API settings modal
-        │               ├── ChatSidebar.java          # 264px history sidebar with search (Ctrl+K)
-        │               ├── CompareDialog.java        # 2-3 university compare dialog
-        │               ├── ComposerPanel.java        # 24px rounded input with attachment & compare
-        │               ├── MessageBubble.java        # User bubbles, assistant markdown & HTML tables
-        │               ├── ProfileDialog.java        # Academic student profile modal
-        │               ├── StarterPromptsPanel.java  # "Welcome to Degreely" greeting & starter cards
+        │               ├── ApiKeyDialog.java         # Gemini API configuration modal
+        │               ├── ChatSidebar.java          # 264px persistent sidebar with search & history
+        │               ├── CompareDialog.java        # University selection dialog for comparisons
+        │               ├── ComposerPanel.java        # 24px rounded input with attachment & send actions
+        │               ├── MessageBubble.java        # Word-wrapped chat bubbles & markdown HTML pane
+        │               ├── ProfileDialog.java        # Student academic background modal
+        │               ├── StarterPromptsPanel.java  # Empty chat welcome screen & starter cards
         │               └── UniTableComponent.java    # Interactive comparison table with CSV export
         │
         └── resources/
             └── data/
-                ├── universities.json     # 20 Universities & 80+ programs dataset
-                └── scholarships.json     # 10 International scholarships dataset
+                └── universities.json     # 566 Verified global universities & programs dataset
 ```
 
 ---
 
-## 🚀 Quick Start Guide
+## 🚀 Getting Started
 
 ### Prerequisites
 - **Java Development Kit (JDK) 17 or higher** installed.
@@ -161,7 +154,7 @@ Degreely/
     ```
 
 ### Running with Maven Wrapper (Recommended)
-You do not need to install Maven manually. The repository includes a patched wrapper that automatically detects your Java 17+ installation:
+No local Maven installation is required. The included wrapper will automatically download required dependencies:
 
 **On Windows (PowerShell / Command Prompt):**
 ```powershell
@@ -175,13 +168,11 @@ chmod +x ./mvnw
 ```
 
 ### Running with Global Maven
-If you already have Maven in your system `PATH`:
 ```bash
 mvn compile exec:java
 ```
 
-### Building an Executable JAR
-To generate a standalone distributable JAR file:
+### Packaging into a Standalone Executable JAR
 ```powershell
 .\mvnw.cmd clean package
 java -jar target/degreely-1.0.0-SNAPSHOT.jar
@@ -189,31 +180,40 @@ java -jar target/degreely-1.0.0-SNAPSHOT.jar
 
 ---
 
+## 🔑 Configuring Your Gemini API Key
+
+1. Launch Degreely.
+2. Click **Gemini Settings** in the bottom-left sidebar.
+3. Paste your free API key from [Google AI Studio](https://aistudio.google.com/app/apikey).
+4. Choose your preferred model (`gemini-2.5-flash` recommended for fast, high-quality responses).
+5. Click **Save Configuration**.
+
+*(Note: Degreely provides offline fallback counseling and full institutional comparisons even without an API key).*
+
+---
+
 ## 💡 Troubleshooting & Tips
 
-- **`JAVA_HOME` not recognized**:
-  - `mvnw.cmd` includes fallback logic to find installed JDKs. If needed, manually set `JAVA_HOME`:
-    ```powershell
-    $env:JAVA_HOME = "C:\Program Files\Java\jdk-26.0.2.1"   # Example path
-    ```
-- **PowerShell Execution Policy Warning**:
-  - If PowerShell blocks scripts:
+- **VS Code Java Language Server Cache**:
+  - If your IDE shows stale warning squiggles after updating files, press `Ctrl + Shift + P` and select **`Java: Clean Java Language Server Workspace`**, then restart VS Code.
+- **PowerShell Execution Policy**:
+  - If script execution is restricted on Windows:
     ```powershell
     Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
     ```
-- **High-DPI / 4K Displays**:
-  - FlatLaf automatically scales Swing UI components to match Windows OS scaling (125%, 150%, 200%) with crisp fonts and borders.
+- **High-DPI / 4K Scaling**:
+  - FlatLaf automatically adapts to Windows display scaling (100%, 125%, 150%, 200%) with crisp fonts and sharp vector borders.
 
 ---
 
 ## 🤝 Contributing
 
-Contributions, feature suggestions, and bug reports are welcome!
-1. Fork the Project: `https://github.com/devlowper/Degreely`
-2. Create your Feature Branch: `git checkout -b feature/NewFeature`
-3. Commit your Changes: `git commit -m 'feat: Add NewFeature'`
-4. Push to the Branch: `git push origin feature/NewFeature`
-5. Open a Pull Request
+Contributions, feedback, and institutional data submissions are welcome!
+1. Fork the repository: `https://github.com/devlowper/Degreely`
+2. Create your feature branch: `git checkout -b feature/NewFeature`
+3. Commit your changes: `git commit -m 'feat: Add NewFeature'`
+4. Push to the branch: `git push origin feature/NewFeature`
+5. Open a Pull Request.
 
 ---
 

@@ -53,7 +53,8 @@ public class ChatStorageService {
 
     public synchronized ChatSession getSession(String id) {
         for (ChatSession s : sessions) {
-            if (s.getId().equals(id)) return s;
+            if (s.getId().equals(id))
+                return s;
         }
         return null;
     }
@@ -129,9 +130,11 @@ public class ChatStorageService {
     }
 
     private void loadSessions() {
-        if (!chatsFile.exists()) return;
+        if (!chatsFile.exists())
+            return;
         try (Reader reader = new FileReader(chatsFile)) {
-            Type listType = new TypeToken<List<ChatSession>>() {}.getType();
+            Type listType = new TypeToken<List<ChatSession>>() {
+            }.getType();
             List<ChatSession> loaded = gson.fromJson(reader, listType);
             if (loaded != null) {
                 sessions.clear();
