@@ -15,9 +15,21 @@
 
 ## 📖 Overview
 
-**Degreely** is a modern, production-grade AI study-abroad counselor desktop application developed in **Java 17**, **Java Swing**, and **FlatLaf**. Designed with a clean, single-page SaaS interface inspired by **Claude.ai** and **Linear**, Degreely empowers students worldwide (with specialized guidance for Bangladesh and South Asia) to explore top universities, calculate real costs, evaluate admissions requirements, and receive 24/7 personalized higher-education guidance.
+### Degreely – AI-Powered Study Abroad Counseling Platform
 
-Powered by the **Google Gemini API** (`gemini-2.5-flash` by default, alongside `gemini-1.5-flash` and `gemini-1.5-pro`), Degreely combines verified institutional data with real-time AI counseling to deliver concise, scannable, and actionable admission strategies.
+**Degreely** is a modern, intelligent, and personalized study-abroad counseling desktop application developed using **Java 17, Java Swing, and FlatLaf**. Designed with a clean, minimalist, single-page SaaS interface inspired by Claude.ai and Linear, Degreely aims to simplify the journey of international education by transforming complex admission, financial, and university-selection processes into a smarter and more accessible experience.
+
+Powered by the **Google Gemini API** (`gemini-2.5-flash` by default, with support for `gemini-1.5-flash` and `gemini-1.5-pro`), Degreely combines AI-driven counseling with university information, admission requirements, scholarship opportunities, and financial planning to deliver personalized, practical, and actionable guidance.
+
+At its core, Degreely introduces the **Smart Pathway Intelligence System**, which analyzes students' academic qualifications, financial capacity, English proficiency, preferred destinations, and career aspirations to identify suitable universities and generate personalized study-abroad strategies.
+
+Its key capabilities include **Smart University Matching**, which recommends institutions based on individual student profiles; **Degreely MatchScore**, which evaluates compatibility with university admission requirements; and **Financial Reality Check**, which estimates tuition fees, accommodation, living expenses, visa costs, and other financial commitments while identifying potential budget gaps. The platform also features **Scholarship Discovery Intelligence**, helping students explore relevant funding opportunities, and **What-If Scenario Simulation**, allowing them to understand how improvements in GPA, IELTS scores, or financial capacity could expand their educational opportunities.
+
+Beyond university selection, Degreely provides an **AI Application Mentor** to assist with Statements of Purpose (SOPs), CV preparation, application guidance, and document planning. Its **My Journey – Intelligent Roadmap** feature generates personalized application timelines, tracks important milestones, and organizes essential tasks from university selection to visa preparation and departure.
+
+With specialized support for **Bangladesh and South Asian students**, Degreely incorporates BDT-based financial estimates, regional education considerations, and destination-specific planning to make international education guidance more relevant and accessible.
+
+**Degreely is built around one simple vision: "Your Global Education Journey, Intelligently Planned."** It goes beyond being a conventional AI chatbot by helping students understand where they can study, what they can afford, how competitive their profiles are, and what steps they need to take next. Ultimately, Degreely transforms study-abroad ambitions into realistic, personalized, and achievable educational pathways.
 
 ---
 
