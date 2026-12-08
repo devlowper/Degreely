@@ -27,14 +27,14 @@ Designed especially for students from Bangladesh and South Asia, Degreely turns 
 
 ## ⚡ Key Highlights
 
-- **Single-Page SaaS Architecture**: Distraction-free desktop experience with no legacy top navbar. Features a persistent 264px left sidebar with quick search (`Ctrl+K`), conversation management, and direct navigation between the **University Catalog** and **AI Chat**.
-- **500+ Top Global Universities**: Curated dataset of **566 institutions across 35+ countries** (US, UK, Canada, Germany, Australia, Switzerland, Singapore, Japan, etc.) with QS World Rankings #1 to #520+, verified tuition fees, GPA cutoffs, and minimum IELTS scores.
-- **Side-by-Side Comparison Matrix (`uni-table`)**: Select 2 or 3 universities to compare tuition, living costs, minimum GPA, IELTS cutoffs, application deadlines, and post-study work visa rights in an interactive comparison table with **Copy Table** and **Export CSV** support.
-- **Concise & Scannable AI Counseling**: AI responses are engineered to provide clear, high-impact guidance (~150–250 words) with bold key metrics, funding feasibilities, and strategic next steps without overwhelming walls of text.
-- **Lucide Vector Icon Suite**: Standard 24x24 resolution-independent vector icons with pure anti-aliasing and zero DPI distortion, eliminating Unicode tofu glyphs (`[]`) across all display scales.
-- **Multimodal Document Upload (📎)**: Attach Statement of Purpose (SOP) drafts, CVs, academic transcripts, or brochures (PDF, PNG, JPG, TXT, CSV, DOCX) for constructive admissions feedback.
-- **Student Profile Personalization**: Automatically tailors admission assessments and scholarship guidance using your stored CGPA, IELTS band, target degree, budget, and destination preferences.
-- **Zero Database Configuration**: Runs out-of-the-box. Institutional datasets load from classpath JSON resources, while conversation history and student profiles are securely persisted to `~/.degreely/`.
+- **Everything on One Screen:** A clean, distraction-free desktop layout with a fixed left sidebar — jump between the University Catalog and AI Chat, manage conversations, and search instantly with `Ctrl+K`. No old-style top menu bar.
+- **566 Universities, 35+ Countries:** A hand-picked dataset covering the US, UK, Canada, Germany, Australia and more, with QS rankings from #1 to #520+, plus verified tuition fees, GPA cutoffs and minimum IELTS scores.
+- **Compare Side by Side (`uni-table`):** Pick any 2 or 3 universities and compare them in one table — tuition, living cost, GPA and IELTS requirements, deadlines and post-study work rights — then copy the table or export it as CSV.
+- **Short, Sharp AI Advice:** Counselling answers are kept to about 150–250 words, with the key numbers in bold — so you see the cost, the chances and the next step at a glance, without reading an essay.
+- **Icons That Never Break:** A complete Lucide vector icon set (24×24) that stays perfectly sharp on every screen — no blank boxes or broken symbols anywhere.
+- **Upload Your Documents:** Attach your SOP draft, CV, transcripts or brochures (PDF, PNG, JPG, TXT, CSV, DOCX) and get direct feedback on them from the AI.
+- **It Knows Your Profile:** Your CGPA, IELTS band, target degree, budget and preferred destinations are saved once — and every recommendation is automatically adjusted to fit *you*.
+- **Zero Setup, Just Run:** No database to install or configure. All university data loads from built-in JSON resources, so Degreely works straight out of the box.
 
 ---
 
