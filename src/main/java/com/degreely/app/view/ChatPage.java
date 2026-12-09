@@ -123,7 +123,7 @@ public class ChatPage extends JPanel {
         JPanel left = new JPanel(new FlowLayout(FlowLayout.LEFT, Theme.SPACING_8, 14));
         left.setOpaque(false);
 
-        headerTitleLabel.setFont(new Font(Theme.FONT_BODY.getName(), Font.BOLD, 14));
+        headerTitleLabel.setFont(new Font(Theme.TITLE_FONT_FAMILY, Font.BOLD, 15));
         headerTitleLabel.setForeground(Theme.TEXT);
 
         left.add(headerTitleLabel);
@@ -487,7 +487,7 @@ public class ChatPage extends JPanel {
                 sb.append("**Counselor Verdict:** Focus your SOP on specific research alignment and secure 2 strong academic recommendations. Apply during priority Fall rounds for maximum scholarship consideration.\n\n");
 
                 if (!geminiService.hasApiKey()) {
-                    sb.append("*(Tip: Add your free Gemini API key in **Gemini Settings** to chat live with AI!)*");
+                    sb.append("*(Tip: Add your free Gemini API key in **Setting** to chat live with AI!)*");
                 }
 
                 return new ChatMessage("assistant", sb.toString());

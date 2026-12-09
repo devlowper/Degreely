@@ -205,15 +205,15 @@ public class MessageBubble extends JPanel {
         int approxPixelWidth = (int) (text.length() * 7.4);
         if (approxPixelWidth > 520 || text.contains("\n")) {
             // For long prompts or multiline text, wrap inside a fixed-width table (540px) so words break cleanly
-            return "<html><body style='font-family:" + Theme.FONT_BODY.getFamily() + "; font-size:13px; color:#0F172A; line-height:1.45; margin:0; padding:0;'>" +
+            return "<html><body style='font-family:sans-serif; font-size:13px; color:#0F172A; line-height:1.45; margin:0; padding:0;'>" +
                     "<table width='540' cellpadding='0' cellspacing='0'><tr>" +
-                    "<td style='font-family:" + Theme.FONT_BODY.getFamily() + "; font-size:13px; color:#0F172A; line-height:1.45; word-wrap:break-word;'>" +
+                    "<td style='font-family:sans-serif; font-size:13px; color:#0F172A; line-height:1.45; word-wrap:break-word;'>" +
                     clean + "</td></tr></table></body></html>";
         } else {
             // For short prompts, shrink-wrap compactly around the text
-            return "<html><body style='font-family:" + Theme.FONT_BODY.getFamily() + "; font-size:13px; color:#0F172A; line-height:1.45; margin:0; padding:0;'>" +
+            return "<html><body style='font-family:sans-serif; font-size:13px; color:#0F172A; line-height:1.45; margin:0; padding:0;'>" +
                     "<table cellpadding='0' cellspacing='0'><tr>" +
-                    "<td style='font-family:" + Theme.FONT_BODY.getFamily() + "; font-size:13px; color:#0F172A; line-height:1.45;'>" +
+                    "<td style='font-family:sans-serif; font-size:13px; color:#0F172A; line-height:1.45;'>" +
                     clean + "</td></tr></table></body></html>";
         }
     }
@@ -223,12 +223,13 @@ public class MessageBubble extends JPanel {
 
         // First convert any markdown tables into styled HTML tables
         String formatted = formatMarkdownTables(md);
+        String titleFont = Theme.TITLE_FONT_FAMILY;
 
         // Convert basic markdown formatting to safe styled HTML
         String html = formatted
-                .replaceAll("(?m)^### (.*)$", "<h3 style='margin:10px 0 4px 0; color:#0F172A; font-size:15px;'>$1</h3>")
-                .replaceAll("(?m)^## (.*)$", "<h2 style='margin:14px 0 6px 0; color:#0F172A; font-size:16px;'>$1</h2>")
-                .replaceAll("(?m)^# (.*)$", "<h1 style='margin:16px 0 8px 0; color:#0F172A; font-size:18px;'>$1</h1>")
+                .replaceAll("(?m)^### (.*)$", "<h3 style='font-family:\"" + titleFont + "\", sans-serif; margin:10px 0 4px 0; color:#0F172A; font-size:15px;'>$1</h3>")
+                .replaceAll("(?m)^## (.*)$", "<h2 style='font-family:\"" + titleFont + "\", sans-serif; margin:14px 0 6px 0; color:#0F172A; font-size:16px;'>$1</h2>")
+                .replaceAll("(?m)^# (.*)$", "<h1 style='font-family:\"" + titleFont + "\", sans-serif; margin:16px 0 8px 0; color:#0F172A; font-size:18px;'>$1</h1>")
                 .replaceAll("\\*\\*(.*?)\\*\\*", "<b style='color:#0F172A;'>$1</b>")
                 .replaceAll("\\*(.*?)\\*", "<i>$1</i>")
                 .replaceAll("`([^`]+)`", "<code style='background:#F1F5F9; padding:2px 4px; color:#E37712; font-size:12px;'>$1</code>")
@@ -237,7 +238,7 @@ public class MessageBubble extends JPanel {
                 .replace("\n", "<br/>");
 
         // Enforce 100% table containment so assistant prose never overflows viewport horizontally
-        return "<html><body style='font-family:" + Theme.FONT_BODY.getFamily() + "; font-size:13px; color:#1E293B; line-height:1.5; margin:0; padding:0;'>" +
+        return "<html><body style='font-family:sans-serif; font-size:13px; color:#1E293B; line-height:1.5; margin:0; padding:0;'>" +
                 "<table width='100%' cellpadding='0' cellspacing='0'><tr><td>" +
                 html + "</td></tr></table></body></html>";
     }

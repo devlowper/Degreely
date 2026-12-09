@@ -94,7 +94,7 @@ public class ChatSidebar extends JPanel {
         JLabel brandIcon = new JLabel(Icons.spark(18, Theme.PRIMARY));
 
         JLabel appName = new JLabel("Degreely");
-        appName.setFont(new Font(Font.SERIF, Font.BOLD, 19));
+        appName.setFont(new Font(Theme.TITLE_FONT_FAMILY, Font.BOLD, 20));
         appName.setForeground(Theme.TEXT);
 
         brandRow.add(brandIcon);
@@ -218,13 +218,13 @@ public class ChatSidebar extends JPanel {
         bottom.add(div);
         bottom.add(Box.createVerticalStrut(8));
 
-        // 2. Settings Section: Student Profile & Gemini Settings
+        // 2. Settings Section: Student Profile & Setting
         JButton profileBtn = createSidebarActionBtn("My Student Profile", Icons.user(15, Theme.TEXT_SECONDARY), e -> {
             Frame owner = (Frame) SwingUtilities.getWindowAncestor(this);
             new ProfileDialog(owner).setVisible(true);
         });
 
-        JButton settingsBtn = createSidebarActionBtn("Gemini Settings", Icons.settings(15, Theme.TEXT_SECONDARY), e -> {
+        JButton settingsBtn = createSidebarActionBtn("Setting", Icons.settings(15, Theme.TEXT_SECONDARY), e -> {
             Frame owner = (Frame) SwingUtilities.getWindowAncestor(this);
             new ApiKeyDialog(owner).setVisible(true);
         });

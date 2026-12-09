@@ -70,7 +70,7 @@ public class CompareDialog extends JDialog {
 
         JLabel iconLabel = new JLabel(Icons.scale(22, Theme.PRIMARY));
         JLabel title = UI.sectionLabel("Compare Universities in Table");
-        title.setFont(new Font(Theme.FONT_TITLE.getName(), Font.BOLD, 18));
+        title.setFont(new Font(Theme.TITLE_FONT_FAMILY, Font.BOLD, 18));
 
         titleRow.add(iconLabel);
         titleRow.add(title);

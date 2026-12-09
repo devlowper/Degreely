@@ -74,7 +74,7 @@ public class UniTableComponent extends JPanel {
         titlePanel.setOpaque(false);
 
         JLabel titleLabel = new JLabel(tableData.getTitle());
-        titleLabel.setFont(new Font(Theme.FONT_TITLE.getName(), Font.BOLD, 16));
+        titleLabel.setFont(new Font(Theme.TITLE_FONT_FAMILY, Font.BOLD, 16));
         titleLabel.setForeground(Theme.TEXT);
 
         JPanel currBadge = UI.badge(tableData.getCurrency(), Theme.LIGHT_BLUE_HIGHLIGHT, Theme.BLUE_TEXT);

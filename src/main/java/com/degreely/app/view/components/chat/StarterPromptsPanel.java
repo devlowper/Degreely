@@ -68,9 +68,9 @@ public class StarterPromptsPanel extends JPanel {
         add(sparkIcon);
         add(Box.createVerticalStrut(Theme.SPACING_12));
 
-        // 2. Greeting Title in Serif font
+        // 2. Greeting Title in Bricolage Grotesque
         JLabel greeting = new JLabel("Welcome to Degreely");
-        greeting.setFont(new Font(Font.SERIF, Font.PLAIN, 32));
+        greeting.setFont(new Font(Theme.TITLE_FONT_FAMILY, Font.BOLD, 32));
         greeting.setForeground(Theme.TEXT);
         greeting.setAlignmentX(CENTER_ALIGNMENT);
         add(greeting);

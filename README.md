@@ -170,7 +170,7 @@ java -jar target/degreely-1.0.0-SNAPSHOT.jar
 ## 🔑 Configuring Your Gemini API Key
 
 1. Launch Degreely.
-2. Click **Gemini Settings** in the bottom-left sidebar.
+2. Click **Setting** in the bottom-left sidebar.
 3. Paste your free API key from [Google AI Studio](https://aistudio.google.com/app/apikey).
 4. Choose your preferred model (`gemini-2.5-flash` recommended for fast, high-quality responses).
 5. Click **Save Configuration**.

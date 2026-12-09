@@ -123,7 +123,7 @@ public class GeminiService {
     public ChatMessage sendMessage(ChatSession session, String userPrompt, List<File> attachedFiles) throws Exception {
         String key = getApiKey();
         if (key.isBlank()) {
-            throw new IllegalStateException("Gemini API Key is not set. Please enter your API key in Gemini Settings or set the GEMINI_API_KEY environment variable.");
+            throw new IllegalStateException("Gemini API Key is not set. Please enter your API key in Setting or set the GEMINI_API_KEY environment variable.");
         }
 
         // 1. Build Payload

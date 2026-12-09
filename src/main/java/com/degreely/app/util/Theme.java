@@ -3,6 +3,7 @@ package com.degreely.app.util;
 import java.awt.Color;
 import java.awt.Font;
 import java.awt.GraphicsEnvironment;
+import java.io.InputStream;
 import java.util.Arrays;
 
 public final class Theme {
@@ -54,29 +55,39 @@ public final class Theme {
     public static final int SPACING_24 = 24;
     public static final int SPACING_32 = 32;
 
-    // Font Family resolution (Inter -> Segoe UI -> SansSerif)
-    private static final String FONT_FAMILY = resolveFontFamily();
+    // Font Families: Title -> Bricolage Grotesque, Body -> sans-serif
+    public static final String BODY_FONT_FAMILY = Font.SANS_SERIF;
+    public static final String TITLE_FONT_FAMILY = resolveTitleFontFamily();
 
-    private static String resolveFontFamily() {
+    private static String resolveTitleFontFamily() {
+        registerBundledFont("fonts/BricolageGrotesque-Regular.ttf");
+        registerBundledFont("fonts/BricolageGrotesque-Bold.ttf");
+
         String[] availableFonts = GraphicsEnvironment.getLocalGraphicsEnvironment()
                 .getAvailableFontFamilyNames();
-        boolean hasInter = Arrays.asList(availableFonts).contains("Inter");
-        if (hasInter) {
-            return "Inter";
-        }
-        boolean hasSegoe = Arrays.asList(availableFonts).contains("Segoe UI");
-        if (hasSegoe) {
-            return "Segoe UI";
+        if (Arrays.asList(availableFonts).contains("Bricolage Grotesque")) {
+            return "Bricolage Grotesque";
         }
         return Font.SANS_SERIF;
     }
 
+    private static void registerBundledFont(String resourcePath) {
+        try (InputStream is = Theme.class.getClassLoader().getResourceAsStream(resourcePath)) {
+            if (is != null) {
+                Font font = Font.createFont(Font.TRUETYPE_FONT, is);
+                GraphicsEnvironment.getLocalGraphicsEnvironment().registerFont(font);
+            }
+        } catch (Exception e) {
+            System.err.println("[Theme] Failed to load bundled font " + resourcePath + ": " + e.getMessage());
+        }
+    }
+
     // Typography Scale
-    public static final Font FONT_HERO = new Font(FONT_FAMILY, Font.BOLD, 26);
-    public static final Font FONT_TITLE = new Font(FONT_FAMILY, Font.BOLD, 22);
-    public static final Font FONT_SECTION = new Font(FONT_FAMILY, Font.BOLD, 17);
-    public static final Font FONT_BODY_LARGE = new Font(FONT_FAMILY, Font.PLAIN, 15);
-    public static final Font FONT_BODY = new Font(FONT_FAMILY, Font.PLAIN, 13);
-    public static final Font FONT_SMALL = new Font(FONT_FAMILY, Font.PLAIN, 12);
-    public static final Font FONT_BUTTON = new Font(FONT_FAMILY, Font.BOLD, 13);
+    public static final Font FONT_HERO = new Font(TITLE_FONT_FAMILY, Font.BOLD, 26);
+    public static final Font FONT_TITLE = new Font(TITLE_FONT_FAMILY, Font.BOLD, 22);
+    public static final Font FONT_SECTION = new Font(TITLE_FONT_FAMILY, Font.BOLD, 17);
+    public static final Font FONT_BODY_LARGE = new Font(BODY_FONT_FAMILY, Font.PLAIN, 15);
+    public static final Font FONT_BODY = new Font(BODY_FONT_FAMILY, Font.PLAIN, 13);
+    public static final Font FONT_SMALL = new Font(BODY_FONT_FAMILY, Font.PLAIN, 12);
+    public static final Font FONT_BUTTON = new Font(BODY_FONT_FAMILY, Font.BOLD, 13);
 }

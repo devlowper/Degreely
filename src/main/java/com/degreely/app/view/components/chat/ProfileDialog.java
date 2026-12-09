@@ -63,7 +63,7 @@ public class ProfileDialog extends JDialog {
 
         JLabel iconLabel = new JLabel(com.degreely.app.util.Icons.user(20, Theme.PRIMARY));
         JLabel title = UI.sectionLabel("Student Academic Profile");
-        title.setFont(new Font(Theme.FONT_TITLE.getName(), Font.BOLD, 18));
+        title.setFont(new Font(Theme.TITLE_FONT_FAMILY, Font.BOLD, 18));
 
         titleRow.add(iconLabel);
         titleRow.add(title);
