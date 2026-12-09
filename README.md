@@ -40,34 +40,17 @@ Designed especially for students from Bangladesh and South Asia, Degreely turns 
 
 ## 🏛️ Core Features
 
-### 1. ✦ Degreely AI Admissions Counselor
-- **Context-Aware Higher Education Advising**: Answers complex questions regarding university admission thresholds, scholarship feasibility (DAAD, Fulbright, Chevening, Commonwealth), visa interview guidelines, and SOP refinements.
-- **Intelligent Conversation Titling**: Automatically generates meaningful, compact session titles from your initial inquiry instead of generic placeholders.
-- **Dynamic Action Bar**: Quick **Copy** (with visual checkmark feedback) and **Regenerate** options beneath assistant messages.
-- **Adaptive Message Bubbles**: Responsive user message bubbles constrained to 540px with automatic word-wrapping to prevent horizontal layout clipping on long prompts.
+### 1. ✦ Your Personal AI Admissions Counsellor
+Ask anything — admission cutoffs, scholarship chances (DAAD, Fulbright, Chevening, Commonwealth), visa interview tips, or SOP polishing — and get answers shaped around your profile. Chats are auto-titled from your first question, every reply has quick **Copy** and **Regenerate** buttons, and long messages wrap neatly inside 540px bubbles, so the chat never breaks.
 
-### 2. 🌍 University Discovery Catalog & Filtering
-- **Multi-Parameter Search & Filter**: Filter universities instantly by:
-  - Keyword (name, city, country, or degree major).
-  - Destination country (dynamic dropdown covering 35+ nations).
-  - Degree level (Bachelor, Master, PhD).
-  - Annual tuition tier (Tuition-Free, Under $35k/yr, Under $60k/yr, or Any).
-- **High-Performance Pagination**: Dynamic chunk loading ("Load More +30") maintaining fluid 60 FPS performance while browsing hundreds of institutions.
-- **Direct AI Inquiries**: Each university card features an **Ask AI Counselor** shortcut that immediately triggers dedicated counseling for that institution.
+### 2. 🌍 Find Your University, Your Way
+Search 566 universities by name, city, country or major, and filter instantly by destination (35+ countries), degree level (Bachelor, Master, PhD) and budget — from tuition-free to under $60k a year. Results load smoothly, 30 at a time, and every university card has an **Ask AI** button to start counselling about that exact institution.
 
-### 3. ⚖️ Multi-University Comparison Tool
-- Accessible from both the **Home Catalog** and **Chat Workspace**.
-- Compares key institutional dimensions side-by-side:
-  - **Academic Cutoffs**: Minimum GPA requirements, IELTS/TOEFL bands, GRE/GMAT policies.
-  - **Financial Realities**: Annual tuition fees ($0 in Germany, up to $60k+ in private US institutions) and estimated monthly living costs.
-  - **Immigration & Visas**: Post-Study Work (PSW) permits (e.g. 3-year US STEM OPT, 2-year UK Graduate Route, 3-year Canada PGWP, 18-month German Job Seeking visa).
-  - **Application Logistics**: Target intakes (Fall/Spring), priority deadlines, and document checklists.
-- Single-click **Copy Table** to clipboard or **Export CSV** for spreadsheet analysis.
+### 3. ⚖️ Compare Before You Decide
+Open the comparison tool from the Catalog or the Chat and place universities side by side: GPA and IELTS/TOEFL cutoffs, GRE/GMAT rules, tuition (from $0 in Germany to $60k+ in the US), living costs, post-study work rights (3-year US STEM OPT, 2-year UK Graduate Route, 3-year Canada PGWP, 18-month German job-seeker visa), deadlines and document checklists. Copy the table in one click, or export it as CSV.
 
-### 4. 👤 Student Academic Profile
-- Access via **My Student Profile** in the bottom left sidebar.
-- Stores cumulative CGPA, IELTS band, GRE scores, yearly budget, target intake, and work experience.
-- Silently incorporated into Gemini system prompts to contextualize every recommendation.
+### 4. 👤 A Profile That Works Silently for You
+Save your CGPA, IELTS, GRE, yearly budget, target intake and work experience once, under **My Student Profile** in the sidebar. Degreely quietly feeds these details into every Gemini answer — so no reply is ever generic; each one is calculated for *your* chances.
 
 ---
 
